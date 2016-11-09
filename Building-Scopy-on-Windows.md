@@ -54,4 +54,31 @@ This can take as long as 10 minutes or more, depending on your CPU.
 
 # Running Scopy
 
-TODO
+To run Scopy, it is required to first set a few environment variables.  
+To do that, click on the Start menu, search for 'environment'. The option 'Edit environment variables for your account' should appear; click on it.
+
+![](https://raw.githubusercontent.com/wiki/analogdevicesinc/scopy/img/menu_search_envvar.png)
+
+The following dialog will open:
+
+![](https://raw.githubusercontent.com/wiki/analogdevicesinc/scopy/img/envvars.png)
+
+You will need to create two environment variables: "PATH" and "PYTHONPATH".  
+First, let's add "PATH":
+
+* Click on "New..."
+* In "Variable name:", write `PATH`
+* In "Variable value:" write `%PATH%;C:\msys64\mingw64\bin`
+* Then click OK.
+
+Finally, add the "PYTHONPATH" variable:
+
+* Click on "New..."
+* In "Variable name:", write `PYTHONPATH`
+* In "Variable value:" write `C:\msys64\mingw64\lib\python3.5;C:\msys64\mingw64\lib\python3.5\plat-win;C:\msys64\mingw64\lib\python3.5\lib-dynload;C:\msys64\mingw64\lib\python3.5\site-packages`
+* Then click OK.
+
+Once those steps are done, the Scopy you built should run.  
+With the file explorer, navigate to C:\\msys64\\home\\\<your_username\>\\scopy\\build, and double-click on scopy.exe.
+
+That's all folks!
