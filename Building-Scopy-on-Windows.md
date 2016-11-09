@@ -12,6 +12,8 @@ When it's done, you need to install a couple of packages that Scopy depends on:
     mingw-w64-x86_64-libzip mingw-w64-x86_64-glib2 mingw-w64-x86_64-glibmm mingw-w64-x86_64-pkg-config \
     git ninja tar
 
+This will take about 5-6 GiB on your hard drive.
+
 ## Installing the pre-compiled libraries
 
 Some dependencies cannot be found in MSYS2 (GNU Radio, libsigrok etc.).  
