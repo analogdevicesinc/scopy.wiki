@@ -10,7 +10,7 @@ When it's done, you need to install a couple of packages that Scopy depends on:
     pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-qt5 mingw-w64-x86_64-libxml2 \
     mingw-w64-x86_64-libusb mingw-w64-x86_64-boost mingw-w64-x86_64-python3 mingw-w64-x86_64-fftw \
     mingw-w64-x86_64-libzip mingw-w64-x86_64-glib2 mingw-w64-x86_64-glibmm mingw-w64-x86_64-pkg-config \
-    git ninja tar
+    mingw-w64-x86_64-ninja git tar
 
 This will take about 5-6 GiB on your hard drive.
 
