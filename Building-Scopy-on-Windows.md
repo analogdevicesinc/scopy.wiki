@@ -65,7 +65,7 @@ The following dialog will open:
 
 ![](https://raw.githubusercontent.com/wiki/analogdevicesinc/scopy/img/envvars.png)
 
-You will need to create two environment variables: "PATH" and "PYTHONPATH".  
+You will need to create two environment variables: "PATH" and "SCOPY_PYTHONPATH".  
 First, let's add "PATH":
 
 * Click on "New..."
