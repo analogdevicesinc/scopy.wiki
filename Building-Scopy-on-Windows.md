@@ -73,10 +73,10 @@ First, let's add "PATH":
 * In "Variable value:" write `%PATH%;C:\msys64\mingw64\bin`
 * Then click OK.
 
-Finally, add the "PYTHONPATH" variable:
+Finally, add the "SCOPY_PYTHONPATH" variable:
 
 * Click on "New..."
-* In "Variable name:", write `PYTHONPATH`
+* In "Variable name:", write `SCOPY_PYTHONPATH`
 * In "Variable value:" write `C:\msys64\mingw64\lib\python3.5;C:\msys64\mingw64\lib\python3.5\plat-win;C:\msys64\mingw64\lib\python3.5\lib-dynload;C:\msys64\mingw64\lib\python3.5\site-packages`
 * Then click OK.
 
