@@ -21,7 +21,13 @@ To simplify things, we created a ZIP package containing these dependencies in pr
 
 Let's download it and extract it in the MSYS2 folder:
 
-    wget http://swdownloads.analog.com/cse/build/msys64.tar.xz -O- | tar -C / --strip-components=1 -xJ
+64-bit pre-compiled libraries
+
+     wget "https://ci.appveyor.com/api/projects/analogdevicesinc/scopy-mingw-build-deps/artifacts/scopy-mingw64-build-deps.tar.xz?branch=master&job=Environment: MINGW_VERSION=mingw64, ARCH=x86_64" -O- | tar -C / --strip-components=1 -xJ
+
+32-bit pre-compiled libraries
+
+     wget "https://ci.appveyor.com/api/projects/analogdevicesinc/scopy-mingw-build-deps/artifacts/scopy-mingw32-build-deps.tar.xz?branch=master&job=Environment: MINGW_VERSION=mingw32, ARCH=i686" -O- | tar -C / --strip-components=1 -xJ
 
 # Building Scopy
 
@@ -77,7 +83,7 @@ Finally, add the "SCOPY_PYTHONPATH" variable:
 
 * Click on "New..."
 * In "Variable name:", write `SCOPY_PYTHONPATH`
-* In "Variable value:" write `C:\msys64\mingw64\lib\python3.5;C:\msys64\mingw64\lib\python3.5\plat-win;C:\msys64\mingw64\lib\python3.5\lib-dynload;C:\msys64\mingw64\lib\python3.5\site-packages`
+* In "Variable value:" write `C:\msys64\mingw64\lib\python3.6;C:\msys64\mingw64\lib\python3.6\plat-win;C:\msys64\mingw64\lib\python3.6\lib-dynload;C:\msys64\mingw64\lib\python3.6\site-packages`
 * Then click OK.
 
 Once those steps are done, the Scopy you built should run.  
