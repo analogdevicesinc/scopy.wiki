@@ -103,9 +103,15 @@
 
 **Build and install Qwt**
 
-Before building Qwt, you need to check out your version of qmake.
+Before building Qwt, you need to check out your version of qmake.   
+Depending on the location of your Qt installation,​ the output of the following command can be either the version of Qt or an error.
 
     qmake --version
+
+If the output is an error it means you have a custom location for Qt. Please use the full path of qmake 5 in the following steps.   
+Example:
+    
+    Use /​opt/​Qt/​5.9.1/​gcc_64/​bin/​qmake instead of qmake
 
 If the Qt version is less than 5, you can do the following:
 
