@@ -29,6 +29,7 @@
 
 **Install Python header files**
 
+    sudo apt-get install python-dev
     sudo apt-get install python3-dev
 
 **Build and install Cheetah**
