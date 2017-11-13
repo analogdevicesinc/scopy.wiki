@@ -19,12 +19,7 @@
 	brew pip cheetah
 	
 
-**Install latest release of libiio**
-	
-	cd ~
-	wget http://swdownloads.analog.com/cse/travis_builds/latest_libiio${LDIST}.pkg
-	sudo installer -pkg latest_libiio${LDIST}.pkg -target /
-
+**Get the latest release of libiio from [here](https://github.com/analogdevicesinc/libiio)**
 	
 **Build and install Boost**
 
