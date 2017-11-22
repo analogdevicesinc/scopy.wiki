@@ -4,7 +4,7 @@
 
 **Install git, cmake, libzip, autoconf, libtool and libxml**
 
-    sudo apt-get install git cmake libzip-dev autoconf libtool libxml2 libxml2-dev libmatio2 libmatio2-dev
+    sudo apt-get install git cmake libzip-dev autoconf libtool libxml2 libxml2-dev libmatio2 libmatio-dev
 
 **Build and install Boost**
 
