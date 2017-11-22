@@ -7,7 +7,7 @@ Follow the instructions on the page linked above to install it, and update it.
 
 When it's done, you need to install a couple of packages that Scopy depends on:
 
-    pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake \ 
+    pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake mingw-w64-x86_64-matio\ 
     mingw-w64-x86_64-libxml2 mingw-w64-x86_64-libusb mingw-w64-x86_64-boost mingw-w64-x86_64-python3 \
     mingw-w64-x86_64-fftw mingw-w64-x86_64-libzip mingw-w64-x86_64-glib2 mingw-w64-x86_64-glibmm \
     mingw-w64-x86_64-pkg-config mingw-w64-x86_64-ninja git tar
