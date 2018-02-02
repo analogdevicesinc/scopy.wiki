@@ -11,6 +11,7 @@ For the source code of Scopy, the following script should be used:
     --align-reference=type
     --add-brackets
     --max-code-length=80
+    --break-after-logical
     --mode=c
     --suffix=none
     --lineend=linux
