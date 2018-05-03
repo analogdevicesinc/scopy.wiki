@@ -6,6 +6,13 @@
 
     sudo apt-get install git cmake libzip-dev autoconf libtool libxml2 libxml2-dev libmatio2 libmatio-dev
 
+
+**Install Python header files**
+
+    sudo apt-get install python-dev
+    sudo apt-get install python3-dev
+
+
 **Build and install Boost**
 
     cd ~
@@ -26,11 +33,6 @@
     ./setup.py build
     sudo ./setup.py install
 
-
-**Install Python header files**
-
-    sudo apt-get install python-dev
-    sudo apt-get install python3-dev
 
 **Build and install Cheetah**
 
