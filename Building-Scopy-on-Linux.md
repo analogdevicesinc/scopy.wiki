@@ -24,25 +24,9 @@
     sudo ./b2 install
 
 
-**Build and install Markdown**
+**Install Markdown and Cheetah**
 
-    cd ~
-    wget https://pypi.python.org/packages/1d/25/3f6d2cb31ec42ca5bd3bfbea99b63892b735d76e26f20dd2dcc34ffe4f0d/Markdown-2.6.8.tar.gz
-    tar -xzvf Markdown-2.6.8.tar.gz
-    cd Markdown-2.6.8
-    ./setup.py build
-    sudo ./setup.py install
-
-
-**Build and install Cheetah**
-
-    cd ~
-    wget https://pypi.python.org/packages/cd/b0/c2d700252fc251e91c08639ff41a8a5203b627f4e0a2ae18a6b662ab32ea/Cheetah-2.4.4.tar.gz
-    tar -xzvf Cheetah-2.4.4.tar.gz
-    cd Cheetah-2.4.4
-    ./setup.py build
-    sudo ./setup.py install
-
+    sudo apt-get install python-cheetah python-markdown
 
 **Install libfftw3**
     
@@ -79,7 +63,7 @@
 **Build and install libsigrok**
 
     cd ~
-    git clone https://github.com/sschnelle/libsigrok/
+    git clone https://github.com/sigrokproject/libsigrok/
     cd libsigrok
     ./autogen.sh
     ./configure --disable-all-drivers --enable-bindings --enable-cxx
