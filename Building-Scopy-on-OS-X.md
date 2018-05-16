@@ -79,7 +79,7 @@
 **Build and install libsigrok**
 
     cd ~
-    git clone https://github.com/sschnelle/libsigrok/
+    git clone https://github.com/sigrokproject/libsigrok/
 	mkdir -p libsigrok/build
     cd libsigrok/build
     ../autogen.sh
