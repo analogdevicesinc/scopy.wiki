@@ -97,7 +97,7 @@ Finally, add the "SCOPY_PYTHONPATH" variable:
 
 * Click on "New..."
 * In "Variable name:", write `SCOPY_PYTHONPATH`
-* In "Variable value:" write `C:\msys64\mingw64\lib\python3.6;C:\msys64\mingw64\lib\python3.6\plat-win;C:\msys64\mingw64\lib\python3.6\lib-dynload;C:\msys64\mingw64\lib\python3.6\site-packages`
+* In "Variable value:" write `C:\msys64\mingw64\lib\python3.7;C:\msys64\mingw64\lib\python3.7\plat-win;C:\msys64\mingw64\lib\python3.7\lib-dynload;C:\msys64\mingw64\lib\python3.7\site-packages`
 * Then click OK.
 
 Once those steps are done, the Scopy you built should run.  
