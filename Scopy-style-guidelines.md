@@ -3,7 +3,7 @@ To enforce style guidelines, [astyle](http://astyle.sourceforge.net/) is used.
 For the source code of Scopy, the following script should be used:
 
     --style=linux
-    --indent=tab=8
+    --indent=force-tab=8
     --attach-namespaces
     --attach-extern-c
     --break-blocks
