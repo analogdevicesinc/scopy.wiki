@@ -13,7 +13,7 @@
 	
 **Install some dependencies using Homebrew**
 
-	brew install brew-pip cmake swig fftw bison autconf automake libtool libzip glibmm doxygen python3 wget qt5 libusb
+	brew install brew-pip cmake swig fftw bison autoconf automake libtool libzip glibmm doxygen python3 wget qt5 libusb
 	sudo pip install --ignore-installed six
 	brew pip mako
 	brew pip cheetah
