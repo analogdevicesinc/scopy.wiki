@@ -2,31 +2,60 @@
 
 ## Installing MSYS2
 
-Download the 64-bit (x86_64) version of MSYS2 from here: <https://msys2.github.io>  
+Download MSYS2 from here: <https://msys2.github.io>  
 Follow the instructions on the page linked above to install it, and update it.
 
-When it's done, you need to install a couple of packages that Scopy depends on:
+When it's done, you need to install a couple of packages (64-bit or 32-bit) that Scopy depends on:
 
-    pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake mingw-w64-x86_64-matio\ 
+**64-bit:**
+
+    pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-cmake mingw-w64-x86_64-matio \ 
     mingw-w64-x86_64-libxml2 mingw-w64-x86_64-libusb mingw-w64-x86_64-boost mingw-w64-x86_64-python3 \
     mingw-w64-x86_64-fftw mingw-w64-x86_64-libzip mingw-w64-x86_64-glib2 mingw-w64-x86_64-glibmm \
-    mingw-w64-x86_64-pkg-config mingw-w64-x86_64-ninja git tar
+    mingw-w64-x86_64-pkg-config mingw-w64-x86_64-ninja mingw-w64-x86_64-breakpad-git git tar
+
+**32-bit:**
+
+    pacman -S mingw-w64-i686-gcc mingw-w64-i686-gdb mingw-w64-i686-cmake mingw-w64-i686-matio \ 
+    mingw-w64-i686-libxml2 mingw-w64-i686-libusb mingw-w64-i686-boost mingw-w64-i686-python3 \
+    mingw-w64-i686-fftw mingw-w64-i686-libzip mingw-w64-i686-glib2 mingw-w64-i686-glibmm \
+    mingw-w64-i686-pkg-config mingw-w64-i686-ninja mingw-w64-i686-breakpad-git git tar
+
+In order to apply the [style guidelines](https://github.com/analogdevicesinc/scopy/wiki/Scopy-style-guidelines) astyle is required:
+
+**64-bit:**
+
+    pacman -S mingw-w64-x86_64-astyle
+
+**32-bit:**
+
+    pacman -S mingw-w64-i686-astyle
+
+An older version of hdf5 is needed, the one that is currently being installed on MSYS2 is not supported:
+
+**64-bit:**
+
+    wget -q http://repo.msys2.org/mingw/x86_64/mingw-w64-x86_64-hdf5-1.8.21-2-any.pkg.tar.xz
+    pacman -U --force --noconfirm mingw-w64-x86_64-hdf5-1.8.21-2-any.pkg.tar.xz
+
+**32-bit:**
+
+    wget -q http://repo.msys2.org/mingw/i686/mingw-w64-i686-hdf5-1.8.21-2-any.pkg.tar.xz
+    pacman -U --force --noconfirm mingw-w64-i686-hdf5-1.8.21-2-any.pkg.tar.xz
 
 This will take about 5-6 GiB on your hard drive.
 
 ## Installing Qt
 
-We need to install Qt 5.9.1, instead of the latest Qt package provided by pacman.
+The latest version of Qt can be installed using:
 
-Downloading and installing Qt 5.9.1 for 64-bit
+**64-bit:**
 
-     wget http://repo.msys2.org/mingw/x86_64/mingw-w64-x86_64-qt5-5.9.1-1-any.pkg.tar.xz
-     pacman -U --noconfirm mingw-w64-x86_64-qt5-5.9.1-1-any.pkg.tar.xz
+    pacman -S mingw-w64-x86_64-qt5
 
-Downloading and installing Qt 5.9.1 for 32-bit
+**32-bit:**
 
-     wget http://repo.msys2.org/mingw/i686/mingw-w64-i686-qt5-5.9.1-1-any.pkg.tar.xz
-     pacman -U --noconfirm mingw-w64-i686-qt5-5.9.1-1-any.pkg.tar.xz
+    pacman -S mingw-w64-i686-qt5
 
 ## Installing the pre-compiled libraries
 
@@ -35,11 +64,11 @@ To simplify things, we created a ZIP package containing these dependencies in pr
 
 Let's download it and extract it in the MSYS2 folder:
 
-64-bit pre-compiled libraries
+**64-bit** pre-compiled libraries
 
      wget "https://ci.appveyor.com/api/projects/analogdevicesinc/scopy-mingw-build-deps/artifacts/scopy-mingw64-build-deps.tar.xz?branch=master&job=Environment: MINGW_VERSION=mingw64, ARCH=x86_64" -O- | tar -C / --strip-components=1 -xJ
 
-32-bit pre-compiled libraries
+**32-bit** pre-compiled libraries
 
      wget "https://ci.appveyor.com/api/projects/analogdevicesinc/scopy-mingw-build-deps/artifacts/scopy-mingw32-build-deps.tar.xz?branch=master&job=Environment: MINGW_VERSION=mingw32, ARCH=i686" -O- | tar -C / --strip-components=1 -xJ
 
