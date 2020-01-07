@@ -1,1 +1,1 @@
-https://wiki.analog.com/university/tools/m2k/scopy/build-windows
+https://wiki.analog.com/university/tools/m2k/scopy/build-linux
