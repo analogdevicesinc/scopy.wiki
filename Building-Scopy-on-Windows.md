@@ -1,1 +1,1 @@
-https://github.com/analogdevicesinc/scopy/wiki/Building-Scopy-on-Windows
+https://wiki.analog.com/university/tools/m2k/scopy/build-windows
